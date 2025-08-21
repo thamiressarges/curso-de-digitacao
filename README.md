@@ -1,6 +1,6 @@
 # 📌 Projeto: Curso de Digitação Interativo (JavaScript)
 
-![Banner de Apresentação](curso_de_digitacao_banner.png)
+![Banner de Apresentação](curso_digitacao_banner.png)
 
 Este projeto foi desenvolvido como parte do curso **“JavaScript do Básico ao Avançado + 132 Projetos Reais”** do Clevison Santos.  
 
